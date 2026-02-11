@@ -1,0 +1,1753 @@
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    list-style: none;
+    color: rgb(178, 178, 212);
+    font-size: 16px;
+    height: 90px;
+    margin-left: -80px;
+}
+
+nav {
+    display: flex;
+    background-color: rgb(17, 17, 17);
+    align-items: center;
+    justify-content: space-around;
+    height: 85px;
+    font-weight: 600;
+    font-family: neue-haas-unica, sans-serif;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.img-1 {
+    height: 100px;
+    width: 170px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.btn-1 {
+    padding: 13px;
+    border-radius: 6px;
+    font-size: medium;
+    font-weight: 550;
+    background-color: rgb(167, 243, 15);
+    border-color: yellowgreen;
+    border: none;
+    margin-bottom: 3px;
+    margin-left: 25px;
+    width: 10%;
+
+}
+
+.btn-1:hover {
+    background-color: rgb(195, 243, 98);
+    color: black;
+}
+
+.hr-line {
+    border-color: yellowgreen;
+    height: 50%;
+    width: 50%;
+    margin-top: 22px;
+}
+
+.li-span {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-left: 140px;
+    margin-right: -121px;
+
+}
+
+.li-div {
+
+    height: 86px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.li-div:hover {
+    border-bottom: 3px solid yellowgreen;
+    color: yellowgreen;
+}
+
+.vid-con {
+    position: absolute;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+ 
+}
+
+.content {
+    position: relative;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 40px;
+    font-size: 80px;
+    margin-top: 25px;
+
+}
+
+.text-container {
+    width: 600px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+}
+
+.feedback-container {
+    right: 0px;
+    position: fixed;
+    top: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.feedback-btn {
+    position: relative;
+    padding: 10px;
+    color: black;
+    background-color: yellowgreen;
+    border: none;
+    border-radius: 8px;
+    width: 135px;
+    font-size: 18px;
+    font-weight: 700;
+    transform: rotate(-90deg);
+    left: 47px;
+}
+
+.feedback-box {
+    display: none;
+    background-color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px 0 0 8px;
+    right: 0;
+}
+
+.feedback-box p {
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+}
+
+.feedback-option {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    padding-top: 20px;
+
+}
+
+.emoji {
+    /* font-size: 20px; */
+}
+
+.emoji:hover {
+    transform: scale(1.5);
+    transition: 1s;
+    filter: drop-shadow(2px 2px 5px yellow);
+}
+
+.feedback-text {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 15px;
+
+}
+
+.feedback-text p {
+    font-size: 17px;
+    color: rgba(0, 0, 0, 0.596);
+}
+
+.feedback-btn1 {
+    padding-top: 30px;
+    padding-left: 300px;
+}
+
+.next {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 70px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.next:hover {
+    transform: scale(1.1);
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.651);
+}
+
+.feedback-container:hover .feedback-box {
+    display: block;
+    margin-top: -100px;
+
+}
+
+.feedback-container:hover .feedback-btn {
+    margin-top: -85px;
+
+}
+
+.content {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 40px;
+    font-size: 39px;
+    margin-top: 25px;
+}
+
+h1 {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p {
+    font-size: 23px;
+    color: rgb(168, 168, 196);
+    margin-top: 19px;
+}
+
+.box {
+    margin-top: 35px;
+
+}
+
+.button1 {
+    padding: 20px;
+    width: 160px;
+    border-radius: 5px;
+    background-color: yellowgreen;
+    border: none;
+    font-weight: 800;
+}
+
+.button2 {
+    padding: 20px;
+    width: 160px;
+    border-radius: 5px;
+    margin-left: 20px;
+    font-weight: 800;
+}
+
+.button1:hover {
+    background-color: rgb(184, 245, 63);
+}
+
+
+.button2 {
+    background-color: rgba(168, 168, 196, 0.151);
+    color: rgb(168, 168, 196);
+    border: none;
+}
+
+.button2:hover {
+    background-color: rgb(168, 168, 196);
+    color: white;
+}
+
+.trial-button {
+
+    background-color: rgba(168, 168, 196, 0.151);
+    height: 35px;
+    width: 345px;
+    margin-top: 40px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 10px;
+
+}
+
+.lable-new {
+    background-color: rgba(184, 245, 63, 0.103);
+    height: 25px;
+    width: 40PX;
+    font-size: 12PX;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    color: rgb(178, 247, 40);
+}
+
+.trial-text {
+    font-size: 15px;
+    color: rgb(168, 168, 196);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.trial-text:hover {
+    color: rgb(178, 247, 40);
+
+}
+
+.hov-con {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    width: 20px;
+    height: 47px;
+
+}
+
+.hov-con::before,
+.hov-con::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 15px;
+    width: 15px;
+    transition: opacity 0.3s ease;
+}
+
+.hov-con::before {
+    content: "";
+    opacity: 1;
+}
+
+.hov-con::after {
+    content: "→";
+    opacity: 0;
+
+}
+
+.hov-con:hover::before {
+    opacity: 0;
+}
+
+.hov-con:hover::after {
+    opacity: 1;
+}
+
+.slide-main {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+
+.slider-container {
+    width: 70vw;
+    height: 80px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -35px;
+    background-color: rgba(0, 0, 0, 0.404);
+    border-radius: 40px;
+}
+
+.slider {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    animation: scroll 20s linear infinite;
+}
+
+.slider-img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.main-container {
+    background-color: #0b121f;
+    border: solid black;
+    width: 100vw;
+
+}
+
+.card-1 {
+    height: 330px;
+    width: 80%;
+    border: 1px solid rgb(56, 82, 5);
+    border-radius: 18px;
+    background-color: rgba(56, 82, 5, 0.76);
+    margin-top: 70px;
+    margin-left: 120px;
+
+}
+
+.card-1:hover {
+    transform: scale(1.1);
+    transition: 1s;
+}
+
+.latest-btn {
+    padding: 15px;
+    border-radius: 28px;
+    background-color: rgba(153, 205, 50, 0.185);
+    color: #90eb08;
+    font-weight: 800;
+    margin: 30px;
+    font-size: 15px;
+    border: none;
+}
+
+.card-1-con {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: -15px;
+}
+
+
+.card-1-text {
+    color: rgb(167, 245, 11);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
+
+.card-1-text2 {
+    color: rgb(144, 235, 8);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+}
+
+.card-1-img {
+    height: 200px;
+}
+
+
+.container-1 {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin: 70px;
+
+}
+
+.card-2 {
+    height: 300px;
+    width: 580px;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    border-radius: 10px;
+    background-color: rgba(168, 168, 196, 0.151);
+}
+
+.card-2-text1 {
+    color: rgb(144, 235, 8);
+    font-size: 75px;
+    margin: 15px;
+}
+
+.card-2-text2 {
+    font-size: 28px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 15px;
+    margin-top: 70px;
+}
+
+.card-3 {
+    height: 300px;
+    width: 580px;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    border-radius: 10px;
+    background-color: rgba(168, 168, 196, 0.151);
+    background: url(https://www.hackthebox.com/images/landingv3/stats-graph-wave.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: rgba(168, 168, 196, 0.151);
+    background-size: cover;
+}
+
+.card-3-text {
+    font-size: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+}
+
+.card-4 {
+    margin-top: 120px;
+    margin-left: 70px;
+}
+
+.card-4-text {
+    font-size: 40px;
+}
+
+.box-2 {
+    margin-top: 25px;
+
+}
+
+.btn-2 {
+    padding: 20px;
+    width: 160px;
+    border-radius: 5px;
+    background-color: yellowgreen;
+    font-weight: 700;
+    border: none;
+    font-weight: 800;
+}
+
+.btn-2:hover {
+    background-color: rgb(184, 245, 63);
+}
+
+
+.btn-3 {
+    background-color: rgba(168, 168, 196, 0.151);
+    color: rgb(168, 168, 196);
+    padding: 20px;
+    width: 160px;
+    border-radius: 5px;
+    font-weight: 700;
+    border: none;
+    font-weight: 800;
+}
+
+.btn-3:hover {
+    background-color: rgb(168, 168, 196);
+    color: white;
+}
+
+.container-2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 30px;
+}
+
+.card-5 {
+    height: 380px;
+    width: 439px;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    background-color: rgba(168, 168, 196, 0.151);
+    border-radius: 15px;
+}
+
+.card-5-text1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    margin-left: 27px;
+    margin-top: 35px;
+    font-size: 22px;
+}
+
+.card-5-text2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    margin-left: 27px;
+}
+
+.card-6 {
+    height: 380px;
+    width: 410px;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    background-color: rgba(168, 168, 196, 0.151);
+    border-radius: 15px;
+}
+
+.card-6-text1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    margin-left: 27px;
+    margin-top: 35px;
+    font-size: 22px;
+}
+
+.card-6-text2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    margin-left: 27px;
+}
+
+.card-7 {
+    height: 380px;
+    width: 410px;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    background-color: rgba(168, 168, 196, 0.151);
+    border-radius: 15px;
+}
+
+.card-7-con1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    margin-left: 27px;
+    margin-top: 35px;
+    font-size: 22px;
+}
+
+.card-7-con2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    margin-left: 27px;
+}
+
+.card-img {
+    height: 220px;
+    width: 410px;
+    margin-top: 30px;
+}
+
+.main-div4 {
+    margin-top: 150px;
+    margin-left: 45px;
+}
+
+.div4-con {
+    font-size: 44px;
+}
+
+.box-3 {
+    margin-top: 25px;
+
+}
+
+.btn-4 {
+    padding: 20px;
+    width: 160px;
+    border-radius: 5px;
+    background-color: yellowgreen;
+    font-weight: 700;
+    border: none;
+    font-weight: 800;
+}
+
+.btn-4:hover {
+    background-color: rgb(184, 245, 63);
+}
+
+
+.btn-5 {
+    background-color: rgba(168, 168, 196, 0.151);
+    color: rgb(168, 168, 196);
+    padding: 20px;
+    width: 160px;
+    border-radius: 5px;
+    font-weight: 700;
+    border: none;
+    font-weight: 800;
+}
+
+.btn-5:hover {
+    background-color: rgb(168, 168, 196);
+    color: white;
+}
+
+.main-div5 {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    margin-left: -20px;
+
+}
+
+.card-8 {
+    height: 235px;
+    width: 645px;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    border-radius: 10px;
+    margin-top: 50px;
+    background-color: rgba(168, 168, 196, 0.151);
+}
+
+.card-8-con1 {
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 25px;
+    margin-top: 20px;
+}
+
+.card-8-con2 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 25px;
+    margin-top: 40px;
+    color: white;
+    font-size: 30px;
+    margin-top: 35px;
+}
+
+.card-8-con3 {
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 25px;
+    margin-top: 45px;
+    color: white;
+    font-size: 22px;
+}
+
+.card-9 {
+    height: 235px;
+    width: 645px;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    border-radius: 10px;
+    margin-top: 50px;
+    background-color: rgba(168, 168, 196, 0.151);
+}
+
+.card-9-con1 {
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 25px;
+    margin-top: 20px;
+}
+
+.icon-img {
+    height: 50px;
+    width: 50px;
+    padding-top: 28px;
+    padding-left: 25px;
+}
+
+.card-9-con2 {
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 25px;
+    margin-top: 25px;
+    color: white;
+    font-size: 22px;
+}
+
+.main-div6 {
+    margin-top: 150px;
+    margin-left: 45px;
+}
+
+.box-4 {
+    margin-top: 25px;
+
+}
+
+.btn-6 {
+    padding: 20px;
+    width: 160px;
+    border-radius: 5px;
+    background-color: yellowgreen;
+    font-weight: 700;
+    border: none;
+    font-weight: 800;
+}
+
+.btn-6:hover {
+    background-color: rgb(184, 245, 63);
+}
+
+
+.btn-7 {
+    background-color: rgba(168, 168, 196, 0.151);
+    color: rgb(168, 168, 196);
+    padding: 20px;
+    width: 160px;
+    border-radius: 5px;
+    font-weight: 700;
+    border: none;
+    font-weight: 800;
+}
+
+.btn-7:hover {
+    background-color: rgb(168, 168, 196);
+    color: white;
+}
+
+.main-div7 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card-10 {
+    height: 235px;
+    width: 760px;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    border-radius: 10px;
+    margin-top: 50px;
+    background-color: rgba(168, 168, 196, 0.151);
+    display: flex;
+    justify-content: space-around;
+}
+
+.card-text1 {
+    margin-left: -65px;
+    width: 240px;
+}
+
+.card-text2 {
+    margin-left: -45px;
+
+}
+
+.card-11 {
+    height: 235px;
+    width: 545px;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    border-radius: 10px;
+    margin-top: 50px;
+    background-color: rgba(168, 168, 196, 0.151);
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.card-text3 {
+    margin-left: 25px;
+    width: 240px;
+}
+
+.card-text4 {
+    display: flex;
+    justify-content: center;
+}
+
+.card-text3-img {
+
+    display: flex;
+    justify-content: center;
+    height: 235px;
+    width: 245px
+}
+
+.main-div8 {
+
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    border-radius: 10px;
+    margin-top: 50px;
+    background-color: rgba(168, 168, 196, 0.151);
+    height: 150px;
+    width: 1350px;
+    margin-left: 45px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+
+}
+
+.container-con {
+    height: 380px;
+    width: 83%;
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    border-radius: 8px;
+    background-image: url(https://www.hackthebox.com/images/landingv3/hackers-bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+}
+
+.con-box {
+    height: 360px;
+    width: 650px;
+    border: 1px solid transparent;
+    padding-top: 20px;
+}
+
+.container-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.container-text {
+    display: flex;
+    gap: 10px;
+    height: 110px;
+}
+
+.hack {
+    color: rgb(144, 235, 8);
+    font-size: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.hacker {
+    color: rgb(144, 235, 8);
+    font-size: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-right: 10px solid;
+    width: 7ch;
+    white-space: nowrap;
+    overflow: hidden;
+    animation:
+        typing 2s steps(7)infinite alternate-reverse,
+        cursor .4s step-end infinite alternate-reverse;
+}
+
+@keyframes cursor {
+    50% {
+        border-color: transparent;
+
+    }
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+}
+
+
+.chat {
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 600;
+    line-height: 10px;
+    padding-top: 20px
+}
+
+.chat-text {
+    display: flex;
+    justify-content: center;
+}
+
+.join {
+    margin-top: 30px;
+}
+
+.rating-img {
+    height: 60px;
+    width: 200px;
+}
+
+.rating-con {
+    padding-top: 20px;
+}
+
+.main-div9 {
+    height: 500px;
+    width: 1000px;
+    margin-top: 100px;
+}
+
+.card-img1 {
+    height: 245px;
+    width: 420px;
+    border-radius: 15px;
+
+}
+
+.card-12 {
+    height: 400px;
+    width: 1100px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-left: 150px;
+    margin-top: 40px;
+}
+
+.main-div10 {
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.trial-text1 {
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    font-weight: 700;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.trial-text2 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 10px;
+}
+
+.form-con {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    border: 1px solid;
+    border-radius: 15px;
+    padding: 40px;
+    gap: 20px;
+    background-color: transparent;
+}
+
+.my-input {
+    background-color: rgba(168, 168, 196, 0.151);
+    border: none;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 10px;
+    color: rgb(168, 168, 196);
+}
+
+.my-input1 {
+    background-color: rgba(168, 168, 196, 0.151);
+    border: none;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 10px;
+    color: rgb(168, 168, 196);
+    width: 208px;
+}
+
+.trial-input {
+    display: flex;
+    flex-direction: column;
+}
+
+textarea {
+    background-color: rgba(168, 168, 196, 0.151);
+    border: none;
+    padding: 20px;
+    border-radius: 10px;
+    height: 80px;
+    margin: 10px;
+    color: white;
+}
+
+input[type="text"]::placeholder {
+    color: rgb(168, 168, 196);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+input[type="email"]::placeholder {
+    color: rgb(168, 168, 196);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+textarea::placeholder {
+    color: rgb(168, 168, 196);
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.trial-btn {
+    padding: 17px;
+    width: 173px;
+    font-size: 17px;
+    border-radius: 8px;
+    background-color: yellowgreen;
+    border: none;
+}
+
+.submit-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.submit-text {
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.text-con {
+
+    width: 129%;
+    margin-left: -90px
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-display {
+    background-color: rgba(168, 168, 196, 0.151);
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    padding: 20px;
+    border-radius: 10px;
+    height: 620px;
+    width: 1250px;
+    margin: 10px;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-btn {
+    padding: 15px;
+    width: 155px;
+    border-radius: 5px;
+    background-color: yellowgreen;
+    font-weight: 700;
+    border: none;
+    font-weight: 800;
+}
+
+.card-13 {
+    height: 605px;
+    width: 445px;
+    border: 1px solid transparent;
+    margin: 10px;
+}
+
+.card {
+    padding-bottom: 42px;
+}
+
+.footer-text {
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+.footer-button {
+    padding-bottom: 60px;
+}
+
+.footer-img3 {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-img4 {
+    display: flex;
+    gap: 50px;
+}
+
+.hr-con {
+    border: 1px solid rgba(168, 168, 196, 0.096);
+    width: 275px;
+}
+
+.footer-logo {
+    padding-bottom: 15px;
+}
+
+.card-con1 {
+    height: 605px;
+    width: 280px;
+    border: 1px solid transparent;
+}
+
+.Team-con {
+    display: block;
+    text-decoration: none;
+    color: rgb(168, 168, 196);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 8px;
+    font-size: 15px;
+}
+
+.product {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 16px;
+}
+
+.Team {
+    color: white;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 8px;
+}
+
+.individual {
+    color: white;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 8px;
+    padding-top: 10px;
+}
+
+.solution {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 16px;
+}
+
+.card-con2 {
+    height: 605px;
+    width: 250px;
+    border: 1px solid transparent;
+}
+
+.job-roles {
+    color: white;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 8px;
+}
+
+.Industries {
+    color: white;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 10px;
+}
+
+.cases {
+    color: white;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 10px;
+}
+
+.card-con3 {
+    height: 605px;
+    width: 250px;
+    border: 1px solid transparent;
+}
+
+.Resources {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 16px;
+}
+
+.Programs {
+    color: white;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 10px;
+}
+
+.Company {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 16px;
+}
+
+.Contact {
+    color: white;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 10px;
+}
+
+.Partners {
+    color: white;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 10px;
+}
+
+.Store {
+    color: white;
+    font-size: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 10px;
+}
+
+.img-card {
+    height: 50px;
+    width: 900px;
+    border: 1px solid gray;
+}
+
+.end-con {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+
+}
+
+.end-con1 {
+    text-decoration: none;
+    color: rgb(168, 168, 196);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+}
+
+@media (max-width: 765px) {
+    nav {
+        height: 70px;
+        width: 765px;
+    }
+
+
+    .img-1 {
+        height: 120px;
+        width: 120px;
+    }
+
+    .btn-1 {
+        padding: 6px;
+        border-radius: 12px;
+        font-size: 13px;
+        font-weight: 550;
+        margin-bottom: -1px;
+        margin-left: 45px;
+    }
+
+    .hr-line {
+        height: 40%;
+        width: 40%;
+        margin-top: 27px;
+    }
+
+    .li-span {
+        display: flex;
+        justify-content: space-between;
+        gap: 5px;
+        margin-left: 22px;
+        margin-right: -100px;
+
+    }
+
+    .li-div {
+
+        height: 86px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .li-div:hover {
+        border-bottom: 3px solid yellowgreen;
+    }
+
+    ul {
+        display: flex;
+        justify-content: center;
+        gap: 22px;
+        list-style: none;
+        color: rgb(168, 168, 196);
+        font-size: 13px;
+        height: 90px;
+        margin-left: -40px;
+    }
+
+    .vid-con {
+
+        height: 90vh;
+        width: 765px;
+
+    }
+
+    .vid-con video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+    }
+
+    .content {
+        position: relative;
+        margin-left: 25px;
+        margin-top: 3px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    p {
+        font-size: 12px;
+        margin-top: 9px;
+    }
+
+    .box {
+        margin-top: 1px;
+
+    }
+
+    .button1 {
+        padding: 9px;
+        width: 100px;
+        border-radius: 5px;
+    }
+
+    .button2 {
+        padding: 8px;
+        width: 100px;
+        border-radius: 5px;
+        margin-left: 5px;
+    }
+
+    .trial-button {
+        height: 21px;
+        width: 221px;
+        margin-top: 5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 1px;
+
+    }
+
+    .lable-new {
+        height: 15px;
+        width: 27PX;
+        font-size: 9PX;
+        border-radius: 8px;
+        margin-left: 2px;
+    }
+
+    .trial-text {
+        font-size: 9px;
+        height: 100%;
+
+    }
+
+
+    .hov-con {
+
+        width: 5px;
+        height: 5px;
+
+    }
+
+    .hov-con::after {
+
+        width: 100%;
+        height: 100%;
+    }
+
+    .hov-con::before {
+
+        width: 100%;
+        height: 100%;
+    }
+
+    .slide-main {
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .slider-container {
+        width: 60vw;
+        height: 45px;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 40px;
+    }
+
+    .slider {
+        display: flex;
+        justify-content: center;
+        /* width: 60vw; */
+        gap: 100px;
+        /* overflow: hidden; */
+        animation: scroll 20s linear infinite;
+    }
+
+    .slider-img {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+
+    }
+
+    .main-card {
+        background-color: black;
+        margin-top: 6px;
+        border: solid black;
+        /* height: 100vh; */
+        width: 765px;
+    }
+
+    .card-1 {
+        height: 220px;
+        width: 80%;
+        border: 1px solid green;
+        border-radius: 20px;
+        margin-top: 30px;
+        background-color: rgba(153, 205, 50, 0.199);
+        margin: 55px;
+    }
+
+    .card-1:hover {
+        transform: scale(1.1);
+        transition: 2s;
+    }
+
+    .card-btn-1 {
+        padding: 6px;
+        border-radius: 25px;
+        background-color: rgba(153, 205, 50, 0.185);
+        color: rgb(144, 235, 8);
+        margin-top: 38px;
+        font-weight: 700;
+        margin: 20px;
+        font-size: 8px;
+        border: none;
+    }
+
+    .card-1-con1 {
+        color: rgb(167, 245, 11);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 13px;
+        padding-left: 20px;
+    }
+
+    .card-1-con2 {
+        color: rgb(144, 235, 8);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: large;
+        font-size: 12px;
+    }
+
+    .card-1-img {
+        height: 130px;
+    }
+
+    .main-div {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin-top: -10px;
+    }
+
+    .main-div2 {
+        display: flex;
+        justify-content: center;
+        gap: 22px;
+        margin-top: -65px;
+
+    }
+
+    .card-2 {
+        height: 170px;
+        width: 340px;
+        border: 1px solid rgba(168, 168, 196, 0.096);
+        border-radius: 10px;
+        margin-top: 50px;
+        background-color: rgba(168, 168, 196, 0.151);
+    }
+
+    .card-2-con1 {
+        color: rgb(144, 235, 8);
+        font-size: 30px;
+        margin-left: 15px;
+        margin-top: 10px;
+    }
+
+    .card-2-con2 {
+        font-size: 20px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-left: 10px;
+        margin-top: 40px;
+    }
+
+    .card-3 {
+        height: 170px;
+        width: 340px;
+        border: 1px solid rgba(168, 168, 196, 0.096);
+        border-radius: 10px;
+        margin-top: 50px;
+        background-color: rgba(168, 168, 196, 0.151);
+        background: url(https://www.hackthebox.com/images/landingv3/stats-graph-wave.svg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-color: rgba(168, 168, 196, 0.151);
+        background-size: cover;
+
+    }
+
+    .card-3-con1 {
+        font-size: 18px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-left: 25px;
+        margin-top: 20px;
+    }
+
+    .card-4 {
+        margin-top: 70px;
+        margin-left: 30px;
+    }
+
+    .card-4-con1 {
+        font-size: 23px;
+    }
+
+    .box-2 {
+        margin-top: 16px;
+        gap: 20px;
+    }
+
+    .btn-2 {
+        padding: 10px;
+        width: 100px;
+        border-radius: 3px;
+        border: none;
+        font-weight: 800;
+        font-size: 12px;
+    }
+
+    .btn-2:hover {
+        background-color: rgb(184, 245, 63);
+    }
+
+    .btn-3 {
+        padding: 10px;
+        width: 100px;
+        border-radius: 3px;
+        border: none;
+        font-weight: 800;
+        font-size: 12px;
+    }
+
+    .btn-3:hover {
+        background-color: rgb(168, 168, 196);
+        color: white;
+    }
+
+    .main-div3 {
+        display: flex;
+        justify-content: center;
+        margin-top: 35px;
+        gap: 10px;
+    }
+
+    .card-5 {
+        height: 310px;
+        width: 235px;
+        border: 1px solid rgba(168, 168, 196, 0.096);
+        background-color: rgba(168, 168, 196, 0.151);
+        border-radius: 12px;
+    }
+
+    .card-5-con1 {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: white;
+        margin-left: 27px;
+        margin-top: 20px;
+        font-size: 14px;
+    }
+
+    .card-5-con2 {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 13px;
+        margin-left: 27px;
+        padding-top: 8px;
+    }
+
+    .card-6 {
+        height: 310px;
+        width: 235px;
+        border: 1px solid rgba(168, 168, 196, 0.096);
+        background-color: rgba(168, 168, 196, 0.151);
+        border-radius: 12px;
+    }
+
+    .card-6-con1 {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: white;
+        margin-left: 27px;
+        margin-top: 20px;
+        font-size: 14px;
+    }
+
+    .card-6-con2 {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 13px;
+        margin-left: 27px;
+        padding-top: 8px;
+    }
+
+    .card-7 {
+        height: 310px;
+        width: 235px;
+        border: 1px solid rgba(168, 168, 196, 0.096);
+        background-color: rgba(168, 168, 196, 0.151);
+        border-radius: 12px;
+    }
+
+    .card-7-con1 {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: white;
+        margin-left: 27px;
+        margin-top: 20px;
+        font-size: 14px;
+    }
+
+    .card-7-con2 {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 13px;
+        margin-left: 27px;
+        padding-top: 8px;
+    }
+
+    .card-img {
+        height: 180px;
+        width: 235px;
+        margin-top: 25px;
+    }
+
+    .main-div4 {
+        margin-top: 100px;
+        margin-left: 30px;
+    }
+
+    .div4-con {
+        font-size: 23px;
+    }
+
+    .box-3 {
+        margin-top: 16px;
+    }
+
+    .btn-4 {
+        padding: 10px;
+        width: 100px;
+        border-radius: 3px;
+        border: none;
+        font-weight: 800;
+        font-size: 12px;
+
+    }
+
+    .btn-4:hover {
+        background-color: rgb(184, 245, 63);
+    }
+
+
+    .btn-5 {
+        padding: 11px;
+        width: 117px;
+        border-radius: 3px;
+        border: none;
+        font-weight: 800;
+        font-size: 12px;
+        background-color: rgba(168, 168, 196, 0.151);
+        color: rgb(168, 168, 196)
+    }
+
+    .btn-5:hover {
+        background-color: rgb(168, 168, 196);
+        color: white;
+    }
+
+
+}
